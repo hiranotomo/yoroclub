@@ -45,7 +45,12 @@ const TOUR_SCHEDULE = [
     start: "2026-10-09",
     end: "2026-11-29",
   },
-  { period: "2026 冬", venue: "九州地方" },
+  {
+    period: "2026.12.6 — 2027.1.17",
+    venue: "九州芸文館",
+    start: "2026-12-06",
+    end: "2027-01-17",
+  },
 ];
 
 type TourItem = (typeof TOUR_SCHEDULE)[number];
@@ -171,7 +176,7 @@ export default function PageContent({
 
             {/* メインビジュアル（ポスター） */}
             <a
-              href="https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/16"
+              href="https://www.kyushu-geibun.jp/main/8654.html"
               target="_blank"
               rel="noopener noreferrer"
               className="block mb-8 group"
@@ -190,7 +195,7 @@ export default function PageContent({
 
             <h2 className="text-lg md:text-2xl font-bold tracking-wide mb-3">
               <a
-                href="https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/16"
+                href="https://www.kyushu-geibun.jp/main/8654.html"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-gray-300 transition-colors underline decoration-gray-700 underline-offset-4 hover:decoration-gray-400"
@@ -204,7 +209,7 @@ export default function PageContent({
             <p className="text-sm md:text-base text-white py-3 border-b border-gray-800 font-[var(--font-jetbrains-mono)]">
               {t("exhibition.date")}
             </p>
-            {/* いま行ける会場の実用情報。紙面(第3号)と豊田市博物館の公式による */}
+            {/* いま行ける会場の実用情報。九州芸文館の公式(展覧会のページとアクセスのページ)による */}
             <dl className="mt-6 grid grid-cols-[5.5rem_1fr] gap-y-2 text-xs md:text-sm text-gray-300 border border-gray-800 p-4">
               <dt className="text-gray-500">{t("venue.address")}</dt>
               <dd>{t("venue.addressValue")}</dd>
@@ -223,7 +228,7 @@ export default function PageContent({
             {/* 公式リンク */}
             <div className="mt-6 flex flex-wrap gap-3">
               <a
-                href="https://hakubutsukan.city.toyota.aichi.jp/exhibitions/special/16"
+                href="https://www.kyushu-geibun.jp/main/8654.html"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 bg-white text-black text-xs font-[var(--font-jetbrains-mono)] hover:bg-gray-200 transition-colors"
